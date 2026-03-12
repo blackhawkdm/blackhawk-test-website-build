@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blackhawk AI — AI-Powered Tools for Agencies</title>
+  <meta name="description" content="Blackhawk AI empowers agencies with cutting-edge AI tools to scale operations, automate workflows, and deliver exceptional results for clients.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <div class="logo-icon">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <path d="M16 2L4 8v16l12 6 12-6V8L16 2z" fill="url(#logo-grad)" opacity="0.9"/>
+            <path d="M16 6l-8 4v12l8 4 8-4V10l-8-4z" fill="#0a0a0a"/>
+            <path d="M16 10l-4 2v8l4 2 4-2v-8l-4-2z" fill="url(#logo-grad2)"/>
+            <defs>
+              <linearGradient id="logo-grad" x1="4" y1="2" x2="28" y2="30">
+                <stop stop-color="#00d4ff"/>
+                <stop offset="1" stop-color="#7b2ff7"/>
+              </linearGradient>
+              <linearGradient id="logo-grad2" x1="12" y1="10" x2="20" y2="22">
+                <stop stop-color="#00d4ff"/>
+                <stop offset="1" stop-color="#7b2ff7"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <span>Blackhawk AI</span>
+      </a>
+      <div class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <div class="nav-actions">
+        <a href="#signup" class="btn btn-primary">Get Started Free</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="container hero-container">
+      <div class="hero-badge" data-animate="fade-up">
+        <span class="badge-dot"></span>
+        Now available for agencies worldwide
+      </div>
+      <h1 data-animate="fade-up" data-delay="100">
+        Supercharge Your Agency<br>
+        <span class="gradient-text">With AI That Delivers</span>
+      </h1>
+      <p class="hero-subtitle" data-animate="fade-up" data-delay="200">
+        Blackhawk AI gives your agency the unfair advantage. Automate client workflows,
+        generate content at scale, and 10x your output — without hiring more people.
+      </p>
+      <div class="hero-cta" data-animate="fade-up" data-delay="300">
+        <a href="#signup" class="btn btn-primary btn-lg">
+          Start Your Free Trial
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#how-it-works" class="btn btn-ghost btn-lg">
+          See How It Works
+        </a>
+      </div>
+      <div class="hero-stats" data-animate="fade-up" data-delay="400">
+        <div class="stat">
+          <span class="stat-number" data-count="500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Agencies Onboarded</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="10">0</span><span class="stat-suffix">x</span>
+          <span class="stat-label">Faster Delivery</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="98">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Client Retention</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Logos Section -->
+  <section class="logos-section">
+    <div class="container">
+      <p class="logos-label">Trusted by forward-thinking agencies</p>
+      <div class="logos-track">
+        <div class="logos-slide">
+          <div class="logo-item">Apex Digital</div>
+          <div class="logo-item">NorthStar Media</div>
+          <div class="logo-item">Velocity Group</div>
+          <div class="logo-item">Summit Creative</div>
+          <div class="logo-item">Ironclad Agency</div>
+          <div class="logo-item">Catalyst Co</div>
+          <div class="logo-item">Apex Digital</div>
+          <div class="logo-item">NorthStar Media</div>
+          <div class="logo-item">Velocity Group</div>
+          <div class="logo-item">Summit Creative</div>
+          <div class="logo-item">Ironclad Agency</div>
+          <div class="logo-item">Catalyst Co</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features" id="features">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Features</span>
+        <h2>Everything Your Agency Needs<br><span class="gradient-text">To Dominate</span></h2>
+        <p>One platform. Every AI tool your team needs to deliver world-class results.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card" data-animate="fade-up" data-delay="0">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="url(#feat1)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="feat1" x1="2" y1="2" x2="22" y2="22"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>AI Content Engine</h3>
+          <p>Generate blog posts, ad copy, social media content, and email campaigns in seconds. Trained on high-converting frameworks your team already uses.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="100">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke="url(#feat2)" stroke-width="2"/>
+              <path d="M12 6v6l4 2" stroke="url(#feat2)" stroke-width="2" stroke-linecap="round"/>
+              <defs><linearGradient id="feat2" x1="2" y1="2" x2="22" y2="22"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Workflow Automation</h3>
+          <p>Automate repetitive tasks across client accounts. From reporting to scheduling to approvals — save 20+ hours per week per team member.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="200">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8l-5-5-5 5M12 3v12" stroke="url(#feat3)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="feat3" x1="3" y1="3" x2="21" y2="21"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Smart Client Reports</h3>
+          <p>Auto-generate beautiful, data-driven client reports. Pull from every platform, add AI insights, and deliver in minutes — not days.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="300">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75" stroke="url(#feat4)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="feat4" x1="1" y1="3" x2="23" y2="21"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>White-Label Ready</h3>
+          <p>Brand the entire platform as your own. Your logo, your colors, your domain. Clients never know the AI magic happening behind the scenes.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="400">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" stroke="url(#feat5)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="feat5" x1="3" y1="2" x2="21" y2="22"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Instant Competitor Intel</h3>
+          <p>AI-powered competitive analysis in one click. Know exactly what your clients' competitors are doing across ads, SEO, social, and content.</p>
+        </div>
+        <div class="feature-card" data-animate="fade-up" data-delay="500">
+          <div class="feature-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="url(#feat6)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="feat6" x1="4" y1="2" x2="20" y2="22"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>Enterprise Security</h3>
+          <p>SOC 2 compliant, end-to-end encryption, and role-based access. Your clients' data stays locked down with military-grade protection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">How It Works</span>
+        <h2>Up and Running<br><span class="gradient-text">In Three Steps</span></h2>
+        <p>No complex setup. No steep learning curve. Just results.</p>
+      </div>
+      <div class="steps">
+        <div class="step" data-animate="fade-up" data-delay="0">
+          <div class="step-number">01</div>
+          <div class="step-content">
+            <h3>Connect Your Accounts</h3>
+            <p>Link your agency's existing tools — ad platforms, CRMs, analytics, social channels. Our integrations handle the rest.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" data-animate="fade-up" data-delay="150">
+          <div class="step-number">02</div>
+          <div class="step-content">
+            <h3>Configure Your AI</h3>
+            <p>Set your brand voice, client preferences, and workflow rules. Blackhawk AI learns your agency's style in minutes.</p>
+          </div>
+        </div>
+        <div class="step-connector"></div>
+        <div class="step" data-animate="fade-up" data-delay="300">
+          <div class="step-number">03</div>
+          <div class="step-content">
+            <h3>Scale Like Never Before</h3>
+            <p>Start generating content, automating workflows, and delivering results that would take a team of 10. Your agency just leveled up.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing Section -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Pricing</span>
+        <h2>Simple, Transparent<br><span class="gradient-text">Agency Pricing</span></h2>
+        <p>No hidden fees. No per-seat charges. Scale your whole team.</p>
+      </div>
+      <div class="pricing-toggle" data-animate="fade-up" data-delay="100">
+        <span class="toggle-label active" id="monthly-label">Monthly</span>
+        <button class="toggle-switch" id="pricing-toggle" aria-label="Toggle annual pricing">
+          <span class="toggle-knob"></span>
+        </button>
+        <span class="toggle-label" id="annual-label">Annual <span class="save-badge">Save 20%</span></span>
+      </div>
+      <div class="pricing-grid">
+        <div class="pricing-card" data-animate="fade-up" data-delay="0">
+          <div class="pricing-header">
+            <h3>Starter</h3>
+            <p>For small agencies getting started with AI</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="197" data-annual="157">197</span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li>Up to 5 client accounts</li>
+            <li>10,000 AI content generations/mo</li>
+            <li>Basic workflow automation</li>
+            <li>Standard reports</li>
+            <li>Email support</li>
+          </ul>
+          <a href="#signup" class="btn btn-outline btn-block">Start Free Trial</a>
+        </div>
+        <div class="pricing-card popular" data-animate="fade-up" data-delay="100">
+          <div class="popular-badge">Most Popular</div>
+          <div class="pricing-header">
+            <h3>Growth</h3>
+            <p>For scaling agencies ready to dominate</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="currency">$</span>
+            <span class="price" data-monthly="497" data-annual="397">497</span>
+            <span class="period">/month</span>
+          </div>
+          <ul class="pricing-features">
+            <li>Up to 25 client accounts</li>
+            <li>Unlimited AI content generations</li>
+            <li>Advanced workflow automation</li>
+            <li>White-label reports</li>
+            <li>Competitor intelligence</li>
+            <li>Priority support</li>
+          </ul>
+          <a href="#signup" class="btn btn-primary btn-block">Start Free Trial</a>
+        </div>
+        <div class="pricing-card" data-animate="fade-up" data-delay="200">
+          <div class="pricing-header">
+            <h3>Enterprise</h3>
+            <p>For large agencies with custom needs</p>
+          </div>
+          <div class="pricing-amount">
+            <span class="price custom-price">Custom</span>
+          </div>
+          <ul class="pricing-features">
+            <li>Unlimited client accounts</li>
+            <li>Unlimited everything</li>
+            <li>Custom AI model training</li>
+            <li>Full white-label platform</li>
+            <li>Dedicated account manager</li>
+            <li>Custom integrations & API</li>
+          </ul>
+          <a href="#signup" class="btn btn-outline btn-block">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">Testimonials</span>
+        <h2>Agencies Love<br><span class="gradient-text">Blackhawk AI</span></h2>
+        <p>Don't take our word for it — hear from agency leaders who made the switch.</p>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-animate="fade-up" data-delay="0">
+          <div class="stars">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+          </div>
+          <blockquote>"We replaced 3 tools with Blackhawk AI and cut our content production time by 80%. Our team of 6 now outperforms agencies with 20+ people."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">JR</div>
+            <div>
+              <strong>Jake Rodriguez</strong>
+              <span>CEO, Apex Digital</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate="fade-up" data-delay="100">
+          <div class="stars">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+          </div>
+          <blockquote>"The white-label reporting alone is worth it. Clients think we have a massive team behind the scenes. Blackhawk AI is our secret weapon."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">SM</div>
+            <div>
+              <strong>Sarah Mitchell</strong>
+              <span>Founder, NorthStar Media</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card" data-animate="fade-up" data-delay="200">
+          <div class="stars">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="#facc15"><path d="M10 1l2.39 4.84L18 6.71l-4 3.9.94 5.5L10 13.38l-4.94 2.73.94-5.5-4-3.9 5.61-.87L10 1z"/></svg>
+          </div>
+          <blockquote>"We onboarded 15 new clients in 2 months after switching to Blackhawk AI. The automation handles what used to require 3 full-time hires."</blockquote>
+          <div class="testimonial-author">
+            <div class="author-avatar">DK</div>
+            <div>
+              <strong>David Kim</strong>
+              <span>Managing Director, Velocity Group</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section class="faq" id="faq">
+    <div class="container">
+      <div class="section-header" data-animate="fade-up">
+        <span class="section-tag">FAQ</span>
+        <h2>Got Questions?<br><span class="gradient-text">We've Got Answers</span></h2>
+      </div>
+      <div class="faq-list" data-animate="fade-up" data-delay="100">
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does it take to set up Blackhawk AI?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Most agencies are fully set up within 30 minutes. Connect your accounts, configure your preferences, and you're generating content and automating workflows immediately. Our onboarding team is available to help if you need it.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I white-label the platform for my clients?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Absolutely. Growth and Enterprise plans include full white-label capabilities — your logo, brand colors, custom domain, and even custom email templates. Your clients will see it as your proprietary platform.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            What integrations do you support?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>We integrate with 50+ platforms including Google Ads, Meta Ads, Google Analytics, HubSpot, Salesforce, Slack, WordPress, Shopify, and many more. Our API also lets you build custom integrations for any tool your agency uses.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Is there a contract or can I cancel anytime?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>No long-term contracts required. Monthly plans can be cancelled anytime. Annual plans are billed upfront but come with a 30-day money-back guarantee. We're confident you'll stay once you see the results.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            How does the AI content generation work?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Our AI is trained on high-performing marketing content and adapts to your brand voice. Set guidelines once, and generate blog posts, ad copy, social posts, emails, and more — all on-brand and ready to publish. Every piece can be reviewed and edited before going live.</p>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Is my clients' data secure?
+            <svg class="faq-chevron" width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M5 7.5l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <div class="faq-answer">
+            <p>Security is our top priority. We're SOC 2 Type II certified, use end-to-end encryption, and never use your data to train models. Role-based access controls, audit logs, and regular penetration testing keep everything locked down.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / Signup Section -->
+  <section class="cta-section" id="signup">
+    <div class="container">
+      <div class="cta-card" data-animate="fade-up">
+        <div class="cta-glow"></div>
+        <h2>Ready to Transform<br><span class="gradient-text">Your Agency?</span></h2>
+        <p>Join 500+ agencies already using Blackhawk AI to deliver better results, faster. Start your 14-day free trial — no credit card required.</p>
+        <form class="signup-form" id="signup-form">
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="name" placeholder="Your full name" required>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" placeholder="Work email address" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <input type="text" id="agency" placeholder="Agency name">
+            </div>
+            <div class="form-group">
+              <select id="size">
+                <option value="" disabled selected>Agency size</option>
+                <option value="1-5">1-5 people</option>
+                <option value="6-15">6-15 people</option>
+                <option value="16-50">16-50 people</option>
+                <option value="50+">50+ people</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">
+            Start Your Free 14-Day Trial
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+              <path d="M4 10h12m0 0l-4-4m4 4l-4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </button>
+          <p class="form-disclaimer">Free 14-day trial. No credit card required. Cancel anytime.</p>
+        </form>
+        <div class="signup-success" id="signup-success" hidden>
+          <div class="success-icon">
+            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+              <circle cx="24" cy="24" r="24" fill="url(#success-grad)"/>
+              <path d="M15 24l6 6 12-12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <defs><linearGradient id="success-grad" x1="0" y1="0" x2="48" y2="48"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient></defs>
+            </svg>
+          </div>
+          <h3>You're in!</h3>
+          <p>Check your email for login details. Welcome to Blackhawk AI.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">
+            <div class="logo-icon">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+                <path d="M16 2L4 8v16l12 6 12-6V8L16 2z" fill="url(#flogo1)" opacity="0.9"/>
+                <path d="M16 6l-8 4v12l8 4 8-4V10l-8-4z" fill="#0a0a0a"/>
+                <path d="M16 10l-4 2v8l4 2 4-2v-8l-4-2z" fill="url(#flogo2)"/>
+                <defs>
+                  <linearGradient id="flogo1" x1="4" y1="2" x2="28" y2="30"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient>
+                  <linearGradient id="flogo2" x1="12" y1="10" x2="20" y2="22"><stop stop-color="#00d4ff"/><stop offset="1" stop-color="#7b2ff7"/></linearGradient>
+                </defs>
+              </svg>
+            </div>
+            <span>Blackhawk AI</span>
+          </a>
+          <p>AI-powered tools built for agencies that want to scale without limits.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#how-it-works">How It Works</a>
+          <a href="#">Integrations</a>
+          <a href="#">Changelog</a>
+        </div>
+        <div class="footer-links">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Contact</a>
+          <a href="#">Partners</a>
+        </div>
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Security</a>
+          <a href="#">GDPR</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Blackhawk AI. All rights reserved.</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Twitter">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="#" aria-label="LinkedIn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          </a>
+          <a href="#" aria-label="YouTube">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
